@@ -1,0 +1,13 @@
+.card-img-top{
+  height: 140px;
+  width: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 1rem auto;
+}
+.container{
+    margin-left: 6rem;
+}
+.bg-success-subtle{
+    border-radius: 50%;
+}
